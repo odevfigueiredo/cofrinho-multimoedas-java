@@ -1,5 +1,7 @@
 # Cofrinho multimoedas — Java
 
+[![Repository quality checks](https://github.com/odevfigueiredo/cofrinho-multimoedas-java/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/odevfigueiredo/cofrinho-multimoedas-java/actions/workflows/quality.yml)
+
 ## 📌 Descrição do Projeto
 
 Este projeto foi desenvolvido com foco didático para demonstrar, na prática, os pilares da POO em Java:
