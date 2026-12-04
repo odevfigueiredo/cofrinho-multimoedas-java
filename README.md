@@ -1,3 +1,5 @@
+# Cofrinho multimoedas — Java
+
 ## 📌 Descrição do Projeto
 
 Este projeto foi desenvolvido com foco didático para demonstrar, na prática, os pilares da POO em Java:
@@ -57,13 +59,14 @@ git clone https://github.com/odevfigueiredo/cofrinho-multimoedas-java.git
 2. Compile os arquivos:
 
 ```bash
-javac banco/*.java
+mkdir -p out
+javac -d out src/banco/*.java
 ```
 
 3. Execute o programa:
 
 ```bash
-java banco.Principal
+java -cp out banco.Principal
 ```
 
 ---
@@ -105,3 +108,7 @@ Projeto de uso livre para fins educacionais e de estudo.
 ---
 
 > Desenvolvido para aprendizado contínuo e consolidação dos fundamentos de Java.
+
+## Limites
+
+Taxas fixas exclusivamente didáticas. Para evolução, usar BigDecimal, arredondamento explícito e testes de valores inválidos, conversão e remoção; não tratar o exercício como ferramenta financeira real.
