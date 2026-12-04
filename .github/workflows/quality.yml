@@ -1,0 +1,26 @@
+name: Repository quality checks
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Compile Java sources
+        run: |
+          mkdir -p out
+          javac -encoding UTF-8 -d out src/module-info.java src/banco/*.java
+          test -f out/banco/Principal.class
