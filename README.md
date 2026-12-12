@@ -1,116 +1,23 @@
-# Cofrinho multimoedas — Java
+<p align="center">
+  <img src="docs/logo.svg" width="76" alt="" />
+</p>
 
-[![Repository quality checks](https://github.com/odevfigueiredo/cofrinho-multimoedas-java/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/odevfigueiredo/cofrinho-multimoedas-java/actions/workflows/quality.yml)
+<h1 align="center">Cofrinho multimoedas</h1>
 
-## 📌 Descrição do Projeto
+<p align="center">Um exercício de orientação a objetos em Java com reais, dólares e euros.</p>
 
-Este projeto foi desenvolvido com foco didático para demonstrar, na prática, os pilares da POO em Java:
+<p align="center">
+  <a href="docs/GUIA.md">Guia técnico</a> ·
+  <a href="README.en.md">English</a>
+</p>
 
-* Abstração
-* Herança
-* Polimorfismo
-* Encapsulamento
+<p align="center">
+  <a href="https://github.com/odevfigueiredo/cofrinho-multimoedas-java/actions/workflows/quality.yml"><img src="https://github.com/odevfigueiredo/cofrinho-multimoedas-java/actions/workflows/quality.yml/badge.svg?branch=main" alt="Resultado da validação" /></a>
+</p>
 
-A aplicação permite ao usuário interagir via terminal com um menu intuitivo, gerenciando moedas de diferentes tipos e realizando a conversão automática para BRL.
+## O exercício
 
----
+- Use o menu do terminal para adicionar, listar e remover moedas por tipo e valor.
+- Compare como cada classe de moeda calcula sua parcela do total em reais.
 
-## 🛠️ Tecnologias Utilizadas
-
-* Java (JDK 21)
-* Programação Orientada a Objetos
-* Scanner (entrada via console)
-* Collections (`ArrayList`)
-
----
-
-## 🧠 Conceitos Aplicados
-
-* Classe abstrata (`Moeda`)
-* Herança (`Real`, `Dolar`, `Euro`)
-* Polimorfismo (métodos `info()` e `converter()`)
-* Encapsulamento de dados
-* Uso de `switch` moderno
-* Remoção de objetos por critério lógico
-
----
-
-## 📂 Estrutura do Projeto
-
-```
-/src
- └── banco
-     ├── Cofrinho.java
-     ├── Moeda.java
-     ├── Real.java
-     ├── Dolar.java
-     ├── Euro.java
-     └── Principal.java
-```
-
----
-
-## ▶️ Como Executar
-
-1. Clone o repositório:
-
-```bash
-git clone https://github.com/odevfigueiredo/cofrinho-multimoedas-java.git
-```
-
-2. Compile os arquivos:
-
-```bash
-mkdir -p out
-javac -d out src/banco/*.java
-```
-
-3. Execute o programa:
-
-```bash
-java -cp out banco.Principal
-```
-
----
-
-## 📋 Funcionalidades
-
-* Adicionar moedas (BRL, USD, EUR)
-* Remover moedas por tipo e valor
-* Listar todas as moedas armazenadas
-* Calcular o total convertido para Real (BRL)
-* Menu interativo via console
-
----
-
-## 💱 Taxas de Conversão Utilizadas
-
-> Valores fixos definidos no código para fins educacionais:
-
-* USD → BRL: **5.31**
-* EUR → BRL: **6.18**
-
----
-
-## 🎯 Objetivo Educacional
-
-Projeto voltado para:
-
-* Prática de POO em Java
-* Estruturação de aplicações de console
-* Organização de código em pacotes
-* Clareza, legibilidade e boas práticas iniciais
-
----
-
-## 📄 Licença
-
-Projeto de uso livre para fins educacionais e de estudo.
-
----
-
-> Desenvolvido para aprendizado contínuo e consolidação dos fundamentos de Java.
-
-## Limites
-
-Taxas fixas exclusivamente didáticas. Para evolução, usar BigDecimal, arredondamento explícito e testes de valores inválidos, conversão e remoção; não tratar o exercício como ferramenta financeira real.
+> As taxas de câmbio são fixas e servem apenas para estudo.
